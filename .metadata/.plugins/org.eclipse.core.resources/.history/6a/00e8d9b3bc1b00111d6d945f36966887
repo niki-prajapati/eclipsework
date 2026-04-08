@@ -1,0 +1,25 @@
+package javapractice1;
+import java.util.Scanner;
+
+public class array1 {
+	public static void main(String[] args) 
+	{
+		int[] a=new int[5];
+		//for(int i=0;i<5;i++)
+		//{
+			//a[i]=i;
+			//System.out.println(a[i]);
+		//}
+		
+		Scanner sc= new Scanner(System.in);
+		System.out.println("enter the size if array");
+		int num=sc.nextInt();
+		for(int i=0;i<num;i++) {
+			System.out.println("enter value for " +a[i]);
+			a[i]=sc.nextInt();
+		}
+		
+		
+	}
+
+}
