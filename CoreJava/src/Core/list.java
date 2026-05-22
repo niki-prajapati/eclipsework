@@ -7,14 +7,14 @@ import java.util.List;
 	public class list {
          //		<generics>
 		public static void main(String[] args) {
-			List<String> list = new ArrayList<>();
-			//list.add(123);
+			List list = new ArrayList();
+			list.add(123);
 			list.add("java");
 			list.add("h");
-			//list.add(false);
-			//list.add(234565467);
-			//list.add(456.456);
-			//list.add(123);
+			list.add(false);
+			list.add(234565467);
+			list.add(456.456);
+			list.add(123);
 			System.out.println(list);
 			System.out.println(list.size());
 			list.add("data");
@@ -24,7 +24,7 @@ import java.util.List;
 			list.set(4, "selenium");
 			System.out.println(list);
 
-			Iterator<String> itr = list.iterator();
+			Iterator itr = list.iterator();
 			while (itr.hasNext()) {
 				System.out.println(itr.next());
 			}

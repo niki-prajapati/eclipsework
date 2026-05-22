@@ -1,0 +1,3 @@
+[2026-05-21 23:56:36] User: admin → Pass - Login Successful
+[2026-05-21 23:56:36] User: user1 → Fail - Access Denied
+[2026-05-21 23:56:36] User: guest → Fail - Access Denied
