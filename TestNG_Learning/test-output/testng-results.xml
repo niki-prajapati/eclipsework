@@ -2,23 +2,23 @@
 <testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-05-25T10:42:31 IST" name="Default suite" finished-at="2026-05-25T10:42:32 IST" duration-ms="71">
+  <suite started-at="2026-05-27T17:40:52 IST" name="Default suite" finished-at="2026-05-27T17:40:52 IST" duration-ms="61">
     <groups>
       <group name="new upi">
-        <method signature="cart.addtocart()[pri:0, instance:ecomm.cart@6c6cb480]" name="addtocart" class="ecomm.cart"/>
+        <method signature="cart.addtocart()[pri:0, instance:ecomm.cart@6743e411]" name="addtocart" class="ecomm.cart"/>
       </group> <!-- new upi -->
     </groups>
-    <test started-at="2026-05-25T10:42:31 IST" name="Default test" finished-at="2026-05-25T10:42:32 IST" duration-ms="71">
+    <test started-at="2026-05-27T17:40:52 IST" name="Default test" finished-at="2026-05-27T17:40:52 IST" duration-ms="61">
       <class name="ecomm.cart">
-        <test-method signature="addtocart()[pri:0, instance:ecomm.cart@6c6cb480]" started-at="2026-05-25T10:42:31 IST" name="addtocart" finished-at="2026-05-25T10:42:31 IST" duration-ms="7" status="PASS">
+        <test-method signature="addtocart()[pri:0, instance:ecomm.cart@6743e411]" started-at="2026-05-27T17:40:52 IST" name="addtocart" finished-at="2026-05-27T17:40:52 IST" duration-ms="7" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- addtocart -->
-        <test-method signature="manageCart()[pri:0, instance:ecomm.cart@6c6cb480]" started-at="2026-05-25T10:42:31 IST" name="manageCart" finished-at="2026-05-25T10:42:31 IST" duration-ms="4" status="PASS">
+        <test-method signature="manageCart()[pri:0, instance:ecomm.cart@6743e411]" started-at="2026-05-27T17:40:52 IST" name="manageCart" finished-at="2026-05-27T17:40:52 IST" duration-ms="1" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- manageCart -->
-        <test-method signature="removeFromCart()[pri:0, instance:ecomm.cart@6c6cb480]" started-at="2026-05-25T10:42:32 IST" name="removeFromCart" finished-at="2026-05-25T10:42:32 IST" duration-ms="1" status="PASS">
+        <test-method signature="removeFromCart()[pri:0, instance:ecomm.cart@6743e411]" started-at="2026-05-27T17:40:52 IST" name="removeFromCart" finished-at="2026-05-27T17:40:52 IST" duration-ms="1" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- removeFromCart -->

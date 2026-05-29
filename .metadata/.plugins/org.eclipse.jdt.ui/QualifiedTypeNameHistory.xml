@@ -26,4 +26,6 @@
     <fullyQualifiedTypeName name="java.time.chrono.MinguoChronology"/>
     <fullyQualifiedTypeName name="DriverConnection.DriverConnection"/>
     <fullyQualifiedTypeName name="java.util.Arrays"/>
+    <fullyQualifiedTypeName name="org.junit.Assert"/>
+    <fullyQualifiedTypeName name="org.junit.runners.Parameterized"/>
 </qualifiedTypeNameHistroy>
